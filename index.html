@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>UIU Campus Drive</title>  <script type="module" crossorigin src="./assets/index-BAJ2Tx-e.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-B9NTZdVq.css">
+</head>
+<body><canvas id="c"></canvas>
+<div id="hud" hidden>
+ <div id="place"><b id="pn"></b><span id="ps"></span></div>
+ <div id="map"><canvas id="mm" width="420" height="420"></canvas></div>
+ <div id="spd"><b id="kmh">0</b><span>km/h</span><i id="gear">D</i></div>
+ <div id="prompt" hidden></div>
+ <div id="lift" hidden><span>Lift: choose a floor</span><div id="lb"></div></div>
+ <div id="toast" hidden></div><div id="dot"></div>
+ <button id="mb" aria-label="Open menu">Menu</button><div id="fps" hidden></div>
+</div>
+<div id="menu"><div class="in">
+ <h1>UIU Campus Drive</h1><p id="sub">United International University, Madani Avenue, Dhaka</p>
+ <div id="load"><div id="bar"></div><span id="lt">Loading map</span></div>
+ <div id="go" hidden>
+  <div class="acts"><button class="p" data-go="drive">Drive</button><button data-go="walk">Walk the campus</button></div>
+  <div class="row"><label for="tm">Time of day</label><input id="tm" type="range" min="5" max="22" step="0.1" value="16"><output id="to">4:00 PM</output></div>
+  <div class="row"><label for="ql">Graphics</label><select id="ql"><option value="0">Low</option><option value="1">Medium</option><option value="2" selected>High</option><option value="3">Ultra</option></select><label for="vl">Volume</label><input id="vl" type="range" min="0" max="1" step="0.05" value="0.55"></div>
+  <div class="row"><label for="tp">Go to</label><select id="tp"></select><button id="tpb">Go</button></div>
+  <div id="keys"></div>
+  <p class="src">Unofficial model. Map data © OpenStreetMap contributors. Building positions checked against satellite imagery. UIU room positions inside each floor are reconstructed, not surveyed.</p>
+ </div></div></div></body></html>
